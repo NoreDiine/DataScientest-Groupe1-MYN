@@ -25,3 +25,20 @@ US6 - Quantité > 5 bloquée
     ${valeur_actuelle}=    Get Element Attribute    ${XPATH_QUANTITE}    value
     ${quantite_num}=    Convert To Integer    ${valeur_actuelle}
     Should Be True    ${quantite_num} <= ${MAX_AUTORISE}    La quantité (${quantite_num}) dépasse le maximum autorisé (${MAX_AUTORISE}) !
+
+TC-US5-02 - Livraison gratuite si commande >= 50€
+    [Tags]    E02    US5    OBLIGATOIRE    CHROME
+    ${threshold}=    Get Env Var    FREE_SHIPPING_THRESHOLD
+
+    Go To Shop
+    Open Any Product
+    FOR    ${i}    IN RANGE    0    10
+        Add Product To Cart
+    END
+    Go To Cart
+    ${total}=    Get Cart Total Amount
+    IF    ${total} < float(${threshold})
+        Skip    Unable to reach ${threshold}€ with current product after multiple adds. Total=${total}.
+    END
+    Go To Checkout
+    Should Have Free Delivery
