@@ -1,0 +1,20 @@
+# Python / venv
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Robot results
+results/
+output.xml
+log.html
+report.html
+selenium-screenshot*.png
+
+# IDE / OS
+.vscode/
+.DS_Store
+
+# Secrets
+.env
+
