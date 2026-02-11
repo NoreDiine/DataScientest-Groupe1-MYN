@@ -37,4 +37,4 @@ Should See Login Error
     Wait Until Page Contains Element    ${ERROR_BOX}    10s
 
 Should Be Logged In
-    Wait Until Page Contains Element    ${LOGOUT_LINK}  15s
+    Wait Until Page Contains Element    ${WELCOME_MESSAGE}  15s
