@@ -14,8 +14,8 @@ ${REGISTER_BUTTON}     xpath=//button[contains(.,'S’inscrire') or contains(.,'
 ${ERROR_BOX}           xpath=//*[contains(@class,'error') or contains(@class,'woocommerce-error')]
 
 # ✅ preuve stable de connexion
-# ${LOGOUT_LINK}         xpath=//a[contains(@href,'customer-logout') or contains(@href,'logout') or contains(.,'Log out') or contains(.,'Logout') or contains(.,'Déconnexion')]
-${}WELCOME_MESSAGE}     xpath=//*[contains(.,'Bonjour') and contains(.,'heureux de vous retrouver') and contains(.,'N’hésitez pas à regarder nos nouveautés, il y en a pour tous les gouts')]
+${LOGOUT_LINK}         xpath=//a[contains(@href,'customer-logout') or contains(@href,'logout') or contains(.,'Log out') or contains(.,'Logout') or contains(.,'Déconnexion')]
+${WELCOME_MESSAGE}     xpath=//*[contains(.,'Bonjour') and contains(.,'heureux de vous retrouver') and contains(.,'N’hésitez pas à regarder nos nouveautés, il y en a pour tous les gouts')]
 
 *** Keywords ***
 Go To My Account
